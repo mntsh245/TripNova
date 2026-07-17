@@ -1,4 +1,5 @@
  import { Ionicons } from "@expo/vector-icons";
+///import {Ionicons} from 
 import { LinearGradient } from "expo-linear-gradient";
 import * as Location from "expo-location";
 import { router } from "expo-router";
